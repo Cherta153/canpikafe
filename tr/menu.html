@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Menü — Canpikafe</title>
-  <link rel="stylesheet" href="/canpikafe/css/style.css?v=7">
+  <link rel="stylesheet" href="/canpikafe/css/style.css?v=8">
 </head>
 <body>
 <header>
@@ -29,17 +29,17 @@
 
 <section class="section" id="food">
   <h2>Yemekler</h2>
-  <div class="menu-list" id="food-list"></div>
+  <div id="food-list"></div>
 </section>
 
 <section class="section" id="drinks">
   <h2>İçecekler</h2>
-  <div class="menu-list" id="drinks-list"></div>
+  <div id="drinks-list"></div>
 </section>
 
 <section class="section" id="desserts">
   <h2>Tatlılar</h2>
-  <div class="menu-list" id="desserts-list"></div>
+  <div id="desserts-list"></div>
 </section>
 
 <footer>
@@ -60,10 +60,25 @@ async function loadMenu() {
     const res = await fetch('/canpikafe/data/menu.json');
     const data = await res.json();
 
-    function render(items, containerId) {
+    function renderCategories(categories, containerId) {
       const container = document.getElementById(containerId);
       if (!container) return;
-      container.innerHTML = (items || []).map(item => `
+
+      const isGrouped = Array.isArray(categories) && categories.length && categories[0].items;
+
+      if (!isGrouped) {
+        container.innerHTML = `<div class="menu-list">${renderItems(categories || [])}</div>`;
+        return;
+      }
+
+      container.innerHTML = categories.map(cat => `
+        <h3 class="category-title">${cat.category || ''}</h3>
+        <div class="menu-list">${renderItems(cat.items || [])}</div>
+      `).join('');
+    }
+
+    function renderItems(items) {
+      return (items || []).map(item => `
         <div class="menu-row ${item.featured ? 'featured' : ''}">
           ${item.image
             ? `<img class="thumb" src="${item.image}" alt="${item.title}">`
@@ -78,9 +93,9 @@ async function loadMenu() {
       `).join('');
     }
 
-    render(data.food, 'food-list');
-    render(data.drinks, 'drinks-list');
-    render(data.desserts, 'desserts-list');
+    renderCategories(data.food, 'food-list');
+    renderCategories(data.drinks, 'drinks-list');
+    renderCategories(data.desserts, 'desserts-list');
   } catch (e) {
     console.error('Menü yüklenemedi:', e);
   }
