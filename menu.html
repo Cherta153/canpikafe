@@ -1,1 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu — Canpikafe</title>
+  <link rel="stylesheet" href="/canpikafe/css/style.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="/canpikafe/">CANPİKAFE</a>
+  <nav>
+    <a href="/canpikafe/">Home</a>
+    <a href="/canpikafe/about.html">About</a>
+    <a href="/canpikafe/menu.html">Menu</a>
+  </nav>
+  <div class="lang-switch">
+    <a href="/canpikafe/menu.html">EN</a>
+    <a href="/canpikafe/tr/menu.html">TR</a>
+  </div>
+</header>
 
+<section class="hero">
+  <h1>OUR MENU</h1>
+  <p>Freshly prepared dishes, drinks and desserts.</p>
+</section>
+
+<section class="section" id="food">
+  <h2>Food</h2>
+  <div class="grid" id="food-grid"></div>
+</section>
+
+<section class="section" id="drinks">
+  <h2>Drinks</h2>
+  <div class="grid" id="drinks-grid"></div>
+</section>
+
+<section class="section" id="desserts">
+  <h2>Desserts</h2>
+  <div class="grid" id="desserts-grid"></div>
+</section>
+
+<footer>© Canpikafe</footer>
+
+<script>
+async function loadMenu() {
+  const res = await fetch('/canpikafe/data/menu.json');
+  const data = await res.json();
+
+  function render(items, containerId) {
+    const container = document.getElementById(containerId);
+    container.innerHTML = items.map(item => `
+      <div class="card ${item.featured ? 'featured' : ''}">
+        ${item.image ? `<img src="${item.image}" alt="${item.title}">` : '<img alt="">'}
+        <div class="card-body">
+          ${item.featured ? `<span class="badge">${item.badge || 'Featured'}</span>` : ''}
+          <h3>${item.title}</h3>
+          <p>${item.description || ''}</p>
+          <div class="price">${item.price} ₺</div>
+        </div>
+      </div>
+    `).join('');
+  }
+
+  render(data.food || [], 'food-grid');
+  render(data.drinks || [], 'drinks-grid');
+  render(data.desserts || [], 'desserts-grid');
+}
+loadMenu();
+</script>
+</body>
+</html>
