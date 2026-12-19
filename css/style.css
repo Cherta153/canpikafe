@@ -20,7 +20,7 @@ body {
   min-height: 100vh;
 }
 
-/* ===== ШАПКА: мокрый асфальт с мукой ===== */
+/* ===== ШАПКА ===== */
 header {
   background-color: var(--asphalt);
   background-image:
@@ -86,7 +86,7 @@ header nav a:hover { color: var(--accent); }
   border-color: var(--accent);
 }
 
-/* ===== ГЛАВНАЯ: три карточки в ряд ===== */
+/* ===== ГЛАВНАЯ ===== */
 .category-grid {
   max-width: 1320px;
   width: 100%;
@@ -183,7 +183,7 @@ footer nav a {
 
 footer nav a:hover { color: var(--accent); }
 
-/* ===== ВНУТРЕННИЕ СТРАНИЦЫ (About, Menu) ===== */
+/* ===== HERO и СЕКЦИИ ===== */
 .hero {
   text-align: center;
   padding: 56px 20px 32px;
@@ -203,13 +203,24 @@ footer nav a:hover { color: var(--accent); }
   line-height: 1.5;
 }
 
-/* Секции меню — во всю ширину, выравнивание по левому краю */
+/* Секции меню: на всю ширину, с боковыми отступами, БЕЗ центрирования */
+.section {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 24px 40px;
+  text-align: left;
+}
+
+/* Если нужно реально от самого левого края экрана, замените выше на:
 .section {
   width: 100%;
   max-width: none;
   margin: 0;
   padding: 24px 48px;
+  text-align: left;
 }
+*/
 
 .section h2 {
   font-size: 28px;
@@ -220,7 +231,6 @@ footer nav a:hover { color: var(--accent); }
   text-align: left;
 }
 
-/* Строки меню: фото | описание | цена */
 .menu-list {
   display: flex;
   flex-direction: column;
@@ -296,7 +306,6 @@ footer nav a:hover { color: var(--accent); }
   min-width: 90px;
 }
 
-/* About: карточка контактов */
 .section .card {
   background: var(--card);
   border-radius: 12px;
@@ -305,7 +314,6 @@ footer nav a:hover { color: var(--accent); }
   border: 1px solid var(--border);
 }
 
-/* Адаптив для планшетов и телефонов */
 @media (max-width: 900px) {
   .section { padding: 20px 24px; }
 }
