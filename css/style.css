@@ -5,6 +5,7 @@
   --card: #ffffff;
   --muted: #6b6b6b;
   --flour: rgba(255, 250, 240, 0.08);
+  --border: #e6e0d6;
 }
 
 * { box-sizing: border-box; }
@@ -19,7 +20,7 @@ body {
   min-height: 100vh;
 }
 
-/* Шапка */
+/* ===== ШАПКА: мокрый асфальт с мукой ===== */
 header {
   background-color: var(--asphalt);
   background-image:
@@ -33,7 +34,7 @@ header {
       transparent 6px
     );
   color: #fff;
-  padding: 18px 32px;
+  padding: 18px 36px;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -49,10 +50,15 @@ header .logo {
   text-decoration: none;
 }
 
+header nav {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
 header nav a {
   color: #f0ece4;
   text-decoration: none;
-  margin-left: 18px;
   font-size: 14px;
   text-transform: uppercase;
   letter-spacing: 1.5px;
@@ -62,16 +68,17 @@ header nav a:hover { color: var(--accent); }
 
 .lang-switch {
   display: flex;
-  gap: 6px;
+  gap: 8px;
 }
 
 .lang-switch a {
   border: 1px solid rgba(255,255,255,0.65);
-  padding: 4px 10px;
+  padding: 5px 12px;
   font-size: 13px;
   color: #fff;
   text-decoration: none;
   border-radius: 3px;
+  text-transform: uppercase;
 }
 
 .lang-switch a:hover {
@@ -79,15 +86,16 @@ header nav a:hover { color: var(--accent); }
   border-color: var(--accent);
 }
 
-/* Главная */
+/* ===== ГЛАВНАЯ: три карточки в ряд ===== */
 .category-grid {
-  max-width: 1280px;
+  max-width: 1320px;
   width: 100%;
   margin: 0 auto;
-  padding: 40px 24px;
+  padding: 44px 32px;
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 24px;
+  gap: 28px;
+  flex: 1;
 }
 
 @media (max-width: 900px) {
@@ -124,7 +132,7 @@ header nav a:hover { color: var(--accent); }
 
 .category-card .label {
   position: absolute;
-  left: 20px;
+  left: 22px;
   bottom: 18px;
   z-index: 2;
   color: #fff;
@@ -135,7 +143,7 @@ header nav a:hover { color: var(--accent); }
   text-shadow: 0 2px 6px rgba(0,0,0,0.6);
 }
 
-/* Подвал */
+/* ===== ПОДВАЛ ===== */
 footer {
   margin-top: auto;
   background-color: var(--asphalt);
@@ -143,7 +151,7 @@ footer {
     radial-gradient(circle at 25% 40%, var(--flour) 0%, transparent 40%),
     radial-gradient(circle at 75% 60%, var(--flour) 0%, transparent 45%);
   color: #ccc;
-  padding: 22px 32px;
+  padding: 22px 36px;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -160,9 +168,13 @@ footer .footer-logo {
   text-decoration: none;
 }
 
+footer nav {
+  display: flex;
+  gap: 18px;
+}
+
 footer nav a {
   color: #ddd;
-  margin-left: 16px;
   font-size: 13px;
   text-decoration: none;
   text-transform: uppercase;
@@ -171,7 +183,7 @@ footer nav a {
 
 footer nav a:hover { color: var(--accent); }
 
-/* Внутренние страницы */
+/* ===== ВНУТРЕННИЕ СТРАНИЦЫ (About, Menu) ===== */
 .hero {
   text-align: center;
   padding: 56px 20px 32px;
@@ -186,14 +198,17 @@ footer nav a:hover { color: var(--accent); }
 .hero p {
   color: var(--muted);
   font-size: 18px;
-  max-width: 700px;
+  max-width: 720px;
   margin: 0 auto;
+  line-height: 1.5;
 }
 
+/* Секции меню — во всю ширину, выравнивание по левому краю */
 .section {
-  max-width: 1100px;
-  margin: 0 auto;
-  padding: 32px 20px;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 24px 48px;
 }
 
 .section h2 {
@@ -201,26 +216,30 @@ footer nav a:hover { color: var(--accent); }
   border-bottom: 2px solid var(--accent);
   display: inline-block;
   padding-bottom: 6px;
-  margin-bottom: 24px;
+  margin: 0 0 20px 0;
+  text-align: left;
 }
 
-/* МЕНЮ: три колонки */
+/* Строки меню: фото | описание | цена */
 .menu-list {
   display: flex;
   flex-direction: column;
   gap: 16px;
+  width: 100%;
 }
 
 .menu-row {
   display: grid;
   grid-template-columns: 160px 1fr auto;
-  gap: 20px;
+  gap: 24px;
   align-items: center;
   background: var(--card);
   border-radius: 10px;
-  padding: 14px 18px;
+  padding: 14px 20px;
   box-shadow: 0 3px 10px rgba(0,0,0,0.06);
-  border: 1px solid #e6e0d6;
+  border: 1px solid var(--border);
+  width: 100%;
+  text-align: left;
 }
 
 .menu-row.featured {
@@ -240,6 +259,7 @@ footer nav a:hover { color: var(--accent); }
   display: flex;
   flex-direction: column;
   gap: 4px;
+  min-width: 0;
 }
 
 .menu-row .info .badge {
@@ -276,7 +296,25 @@ footer nav a:hover { color: var(--accent); }
   min-width: 90px;
 }
 
+/* About: карточка контактов */
+.section .card {
+  background: var(--card);
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+  border: 1px solid var(--border);
+}
+
+/* Адаптив для планшетов и телефонов */
+@media (max-width: 900px) {
+  .section { padding: 20px 24px; }
+}
+
 @media (max-width: 650px) {
+  header { padding: 16px 20px; }
+  footer { padding: 20px; }
+  .hero h1 { font-size: 32px; }
+
   .menu-row {
     grid-template-columns: 1fr;
     text-align: left;
