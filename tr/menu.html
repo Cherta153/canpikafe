@@ -1,1 +1,78 @@
 
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menü — Canpikafe</title>
+  <link rel="stylesheet" href="/canpikafe/css/style.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="/canpikafe/tr/">CANPİKAFE</a>
+  <nav>
+    <a href="/canpikafe/tr/">Ana Sayfa</a>
+    <a href="/canpikafe/tr/about.html">Hakkımızda</a>
+    <a href="/canpikafe/tr/menu.html">Menü</a>
+  </nav>
+  <div class="lang-switch">
+    <a href="/canpikafe/menu.html">EN</a>
+    <a href="/canpikafe/tr/menu.html">TR</a>
+  </div>
+</header>
+
+<section class="hero">
+  <h1>MENÜMÜZ</h1>
+  <p>Taze hazırlanan yemekler, içecekler ve tatlılar.</p>
+</section>
+
+<section class="section" id="food">
+  <h2>Yemekler</h2>
+  <div class="grid" id="food-grid"></div>
+</section>
+
+<section class="section" id="drinks">
+  <h2>İçecekler</h2>
+  <div class="grid" id="drinks-grid"></div>
+</section>
+
+<section class="section" id="desserts">
+  <h2>Tatlılar</h2>
+  <div class="grid" id="desserts-grid"></div>
+</section>
+
+<footer>© Canpikafe</footer>
+
+<script>
+async function loadMenu() {
+  try {
+    const res = await fetch('/canpikafe/data/menu.json');
+    const data = await res.json();
+
+    function render(items, containerId) {
+      const container = document.getElementById(containerId);
+      if (!container) return;
+      container.innerHTML = (items || []).map(item => `
+        <div class="card ${item.featured ? 'featured' : ''}">
+          ${item.image ? `<img src="${item.image}" alt="${item.title}">` : '<img alt="">'}
+          <div class="card-body">
+            ${item.featured ? `<span class="badge">${item.badge || 'Öne Çıkan'}</span>` : ''}
+            <h3>${item.title}</h3>
+            <p>${item.description || ''}</p>
+            <div class="price">${item.price} ₺</div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    render(data.food, 'food-grid');
+    render(data.drinks, 'drinks-grid');
+    render(data.desserts, 'desserts-grid');
+  } catch (e) {
+    console.error('Menü yüklenemedi:', e);
+  }
+}
+loadMenu();
+</script>
+</body>
+</html>
