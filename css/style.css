@@ -43,11 +43,15 @@ header {
 }
 
 header .logo {
-  font-size: 24px;
-  letter-spacing: 3px;
-  font-weight: bold;
-  color: #fff;
+  display: inline-flex;
+  align-items: center;
   text-decoration: none;
+}
+
+header .logo .logo-img {
+  height: 36px;
+  width: auto;
+  display: block;
 }
 
 header nav {
@@ -86,7 +90,7 @@ header nav a:hover { color: var(--accent); }
   border-color: var(--accent);
 }
 
-/* ===== ГЛАВНАЯ ===== */
+/* ===== ГЛАВНАЯ: три карточки в ряд ===== */
 .category-grid {
   max-width: 1320px;
   width: 100%;
@@ -161,11 +165,15 @@ footer {
 }
 
 footer .footer-logo {
-  font-size: 20px;
-  letter-spacing: 3px;
-  color: #fff;
-  font-weight: bold;
+  display: inline-flex;
+  align-items: center;
   text-decoration: none;
+}
+
+footer .footer-logo .logo-img {
+  height: 28px;
+  width: auto;
+  display: block;
 }
 
 footer nav {
@@ -220,7 +228,7 @@ footer nav a:hover { color: var(--accent); }
   text-align: left;
 }
 
-/* ===== МЕНЮ ===== */
+/* ===== МЕНЮ: три колонки ===== */
 .menu-list {
   display: flex;
   flex-direction: column;
@@ -242,7 +250,9 @@ footer nav a:hover { color: var(--accent); }
   text-align: left;
 }
 
-.menu-row.featured { border: 2px solid var(--accent); }
+.menu-row.featured {
+  border: 2px solid var(--accent);
+}
 
 .menu-row .thumb {
   width: 160px;
