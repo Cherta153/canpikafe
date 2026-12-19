@@ -1,1 +1,92 @@
 
+media:
+  input: public/uploads
+  output: /canpikafe/uploads
+
+content:
+  - name: menu
+    label: Menu Data
+    type: file
+    path: data/menu.json
+    fields:
+      - name: food
+        label: Food
+        type: object
+        list: true
+        fields:
+          - name: title
+            type: string
+            label: Dish Name
+            required: true
+          - name: description
+            type: text
+            label: Description
+          - name: price
+            type: number
+            label: Price
+            required: true
+          - name: image
+            type: image
+            label: Photo
+          - name: featured
+            type: boolean
+            label: Dish of the Day / Special
+            default: false
+          - name: badge
+            type: string
+            label: Badge Text
+            description: e.g. "Dish of the Day" or "Special"
+
+      - name: drinks
+        label: Drinks
+        type: object
+        list: true
+        fields:
+          - name: title
+            type: string
+            label: Drink Name
+            required: true
+          - name: description
+            type: text
+            label: Description
+          - name: price
+            type: number
+            label: Price
+            required: true
+          - name: image
+            type: image
+            label: Photo
+          - name: featured
+            type: boolean
+            label: Special
+            default: false
+          - name: badge
+            type: string
+            label: Badge Text
+
+      - name: desserts
+        label: Desserts
+        type: object
+        list: true
+        fields:
+          - name: title
+            type: string
+            label: Dessert Name
+            required: true
+          - name: description
+            type: text
+            label: Description
+          - name: price
+            type: number
+            label: Price
+            required: true
+          - name: image
+            type: image
+            label: Photo
+          - name: featured
+            type: boolean
+            label: Special
+            default: false
+          - name: badge
+            type: string
+            label: Badge Text
