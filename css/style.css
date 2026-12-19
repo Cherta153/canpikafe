@@ -228,6 +228,20 @@ footer nav a:hover { color: var(--accent); }
   text-align: left;
 }
 
+/* Заголовок подраздела (категории внутри Food/Drinks/Desserts) */
+.category-title {
+  font-size: 20px;
+  color: var(--accent);
+  margin: 28px 0 12px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+.category-title:first-child {
+  margin-top: 0;
+}
+
 /* ===== МЕНЮ: три колонки ===== */
 .menu-list {
   display: flex;
