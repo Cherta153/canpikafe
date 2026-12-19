@@ -1,0 +1,38 @@
+{
+  "food": [
+    {
+      "title": "Grilled Chicken",
+      "description": "With seasonal vegetables and lemon butter.",
+      "price": 220,
+      "image": "/canpikafe/uploads/chicken.jpg",
+      "featured": true,
+      "badge": "Dish of the Day"
+    },
+    {
+      "title": "Beef Burger",
+      "description": "Homemade bun, cheddar, caramelized onion.",
+      "price": 260,
+      "image": "/canpikafe/uploads/burger.jpg",
+      "featured": false
+    }
+  ],
+  "drinks": [
+    {
+      "title": "Turkish Tea",
+      "description": "Freshly brewed, served in traditional glass.",
+      "price": 25,
+      "image": "/canpikafe/uploads/tea.jpg",
+      "featured": false
+    }
+  ],
+  "desserts": [
+    {
+      "title": "Baklava",
+      "description": "Pistachio, honey syrup.",
+      "price": 120,
+      "image": "/canpikafe/uploads/baklava.jpg",
+      "featured": true,
+      "badge": "Special"
+    }
+  ]
+}
