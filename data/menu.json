@@ -1,38 +1,139 @@
 {
   "food": [
     {
-      "title": "Sade Omlet / Plain Omelet",
-      "description": "Sade Omlet / Plain Omelet",
-      "price": 220,
-      "image": "/canpikafe/uploads/chicken.jpg",
-      "featured": true,
-      "badge": "Dish of the Day"
+      "category": "Breakfast",
+      "items": [
+        {
+          "title": "Menemen",
+          "description": "Turkish scrambled eggs with tomatoes and peppers.",
+          "price": 180,
+          "image": "",
+          "featured": false,
+          "badge": ""
+        },
+        {
+          "title": "Serpme Kahvaltı",
+          "description": "Traditional Turkish breakfast spread for two.",
+          "price": 450,
+          "image": "",
+          "featured": true,
+          "badge": "Dish of the Day"
+        }
+      ]
     },
     {
-      "title": "Beef Burger",
-      "description": "Homemade bun, cheddar, caramelized onion.",
-      "price": 260,
-      "image": "/canpikafe/uploads/burger.jpg",
-      "featured": false
+      "category": "Salads",
+      "items": [
+        {
+          "title": "Çoban Salatası",
+          "description": "Fresh tomato, cucumber, onion and parsley salad.",
+          "price": 120,
+          "image": "",
+          "featured": false,
+          "badge": ""
+        }
+      ]
+    },
+    {
+      "category": "Main Dishes",
+      "items": [
+        {
+          "title": "Grilled Chicken",
+          "description": "With seasonal vegetables and lemon butter.",
+          "price": 220,
+          "image": "/canpikafe/uploads/chicken.jpg",
+          "featured": true,
+          "badge": "Dish of the Day"
+        },
+        {
+          "title": "Beef Burger",
+          "description": "Homemade bun, cheddar, caramelized onion.",
+          "price": 260,
+          "image": "/canpikafe/uploads/burger.jpg",
+          "featured": false,
+          "badge": ""
+        }
+      ]
     }
   ],
   "drinks": [
     {
-      "title": "Turkish Tea",
-      "description": "Freshly brewed, served in traditional glass.",
-      "price": 25,
-      "image": "/canpikafe/uploads/tea.jpg",
-      "featured": false
+      "category": "Hot Drinks",
+      "items": [
+        {
+          "title": "Turkish Tea",
+          "description": "Freshly brewed, served in traditional glass.",
+          "price": 25,
+          "image": "/canpikafe/uploads/tea.jpg",
+          "featured": false,
+          "badge": ""
+        },
+        {
+          "title": "Turkish Coffee",
+          "description": "Traditional finely ground coffee.",
+          "price": 45,
+          "image": "",
+          "featured": false,
+          "badge": ""
+        }
+      ]
+    },
+    {
+      "category": "Cold Drinks",
+      "items": [
+        {
+          "title": "Ayran",
+          "description": "Refreshing yogurt drink.",
+          "price": 35,
+          "image": "",
+          "featured": false,
+          "badge": ""
+        },
+        {
+          "title": "Fresh Orange Juice",
+          "description": "Freshly squeezed.",
+          "price": 80,
+          "image": "",
+          "featured": true,
+          "badge": "Special"
+        }
+      ]
     }
   ],
   "desserts": [
     {
-      "title": "Baklava",
-      "description": "Pistachio, honey syrup.",
-      "price": 120,
-      "image": "/canpikafe/uploads/baklava.jpg",
-      "featured": true,
-      "badge": "Special"
+      "category": "Traditional",
+      "items": [
+        {
+          "title": "Baklava",
+          "description": "Pistachio, honey syrup.",
+          "price": 120,
+          "image": "/canpikafe/uploads/baklava.jpg",
+          "featured": true,
+          "badge": "Special"
+        },
+        {
+          "title": "Künefe",
+          "description": "Warm cheese dessert with syrup and pistachio.",
+          "price": 150,
+          "image": "",
+          "featured": false,
+          "badge": ""
+        }
+      ]
+    },
+    {
+      "category": "Cakes & Pastries",
+      "items": [
+        {
+          "title": "Cheesecake",
+          "description": "Classic New York style cheesecake.",
+          "price": 130,
+          "image": "",
+          "featured": false,
+          "badge": ""
+        }
+      ]
     }
   ]
 }
