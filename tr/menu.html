@@ -61,7 +61,9 @@ async function loadMenu() {
       if (!container) return;
       container.innerHTML = (items || []).map(item => `
         <div class="menu-row ${item.featured ? 'featured' : ''}">
-          ${item.image ? `<img class="thumb" src="${item.image}" alt="${item.title}">` : '<div class="thumb"></div>'}
+          ${item.image
+            ? `<img class="thumb" src="${item.image}" alt="${item.title}">`
+            : `<div class="thumb"></div>`}
           <div class="info">
             ${item.featured ? `<span class="badge">${item.badge || 'Öne Çıkan'}</span>` : ''}
             <h3>${item.title}</h3>
