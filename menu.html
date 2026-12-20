@@ -110,6 +110,15 @@ async function loadMenu() {
     renderCategories(data.food, 'food-list');
     renderCategories(data.drinks, 'drinks-list');
     renderCategories(data.desserts, 'desserts-list');
+
+    if (location.hash) {
+      const target = document.querySelector(location.hash);
+      if (target) {
+        setTimeout(() => {
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }, 100);
+      }
+    }
   } catch (e) {
     console.error('Failed to load menu:', e);
   }
