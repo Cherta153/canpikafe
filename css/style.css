@@ -70,6 +70,26 @@ header nav a {
 
 header nav a:hover { color: var(--accent); }
 
+/* Пункт Home с иконкой домика */
+header nav a.nav-home,
+footer nav a.nav-home {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+header nav a.nav-home svg,
+footer nav a.nav-home svg {
+  width: 15px;
+  height: 15px;
+  display: block;
+  stroke: currentColor;
+  stroke-width: 1.5;
+  fill: none;
+  stroke-linecap: square;
+  stroke-linejoin: miter;
+}
+
 .lang-switch {
   display: flex;
   gap: 8px;
@@ -228,7 +248,7 @@ footer nav a:hover { color: var(--accent); }
   text-align: left;
 }
 
-/* Заголовок подраздела (категории внутри Food/Drinks/Desserts) */
+/* Заголовок подраздела */
 .category-title {
   font-size: 20px;
   color: var(--accent);
@@ -366,7 +386,7 @@ footer nav a:hover { color: var(--accent); }
   letter-spacing: 0.5px;
 }
 
-/* Контакты и линейные квадратные SVG-иконки */
+/* Контакты и SVG-иконки */
 .contact-list {
   list-style: none;
   padding: 0;
