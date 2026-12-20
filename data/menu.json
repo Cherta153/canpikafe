@@ -1,33 +1,253 @@
 {
   "food": [
     {
-      "category": "Breakfast",
+      "category": "Breakfast Options",
       "items": [
         {
-          "title": "Menemen",
-          "description": "Turkish scrambled eggs with tomatoes and peppers.",
-          "price": 180,
+          "title": "Kahvaltı Tabağı / Breakfast Plate",
+          "description": "",
+          "price": 0,
+          "image": "",
+          "featured": false,
+          "badge": ""
+        }
+      ]
+    },
+    {
+      "category": "Omelet Options",
+      "items": [
+        {
+          "title": "Sade Omlet / Plain Omelet",
+          "description": "",
+          "price": 0,
           "image": "",
           "featured": false,
           "badge": ""
         },
         {
-          "title": "Serpme Kahvaltı",
-          "description": "Traditional Turkish breakfast spread for two.",
-          "price": 450,
+          "title": "Peynirli Omlet / Cheese Omelet with Herbs",
+          "description": "",
+          "price": 0,
           "image": "",
-          "featured": true,
-          "badge": "Dish of the Day"
+          "featured": false,
+          "badge": ""
+        },
+        {
+          "title": "Kaşarlı Omlet / Cheddar Omelet",
+          "description": "",
+          "price": 0,
+          "image": "",
+          "featured": false,
+          "badge": ""
+        },
+        {
+          "title": "Karışık Omlet / Mixed Omelet (with sausage and cheddar)",
+          "description": "",
+          "price": 0,
+          "image": "",
+          "featured": false,
+          "badge": ""
+        },
+        {
+          "title": "Kavurmalı Kaşarlı Omlet / Minced Meat and Cheddar Omelet",
+          "description": "",
+          "price": 0,
+          "image": "",
+          "featured": false,
+          "badge": ""
         }
       ]
     },
     {
-      "category": "Salads",
+      "category": "Pan-Fried Eggs",
       "items": [
         {
-          "title": "Çoban Salatası",
-          "description": "Fresh tomato, cucumber, onion and parsley salad.",
-          "price": 120,
+          "title": "Sahanda Yumurta / Pan-Fried Eggs",
+          "description": "",
+          "price": 0,
+          "image": "",
+          "featured": false,
+          "badge": ""
+        },
+        {
+          "title": "Peynirli Yumurta / Cheese Eggs",
+          "description": "",
+          "price": 0,
+          "image": "",
+          "featured": false,
+          "badge": ""
+        },
+        {
+          "title": "Sucuklu Yumurta / Sausage Eggs",
+          "description": "",
+          "price": 0,
+          "image": "",
+          "featured": false,
+          "badge": ""
+        },
+        {
+          "title": "Kavurmalı Yumurta / Minced Meat Eggs",
+          "description": "",
+          "price": 0,
+          "image": "",
+          "featured": false,
+          "badge": ""
+        }
+      ]
+    },
+    {
+      "category": "Toast Options",
+      "items": [
+        {
+          "title": "Sucuklu Tost / Sausage Toast",
+          "description": "",
+          "price": 0,
+          "image": "",
+          "featured": false,
+          "badge": ""
+        },
+        {
+          "title": "Çift Kaşarlı Tost / Double Cheddar Toast",
+          "description": "",
+          "price": 0,
+          "image": "",
+          "featured": false,
+          "badge": ""
+        },
+        {
+          "title": "Karışık Tost / Mixed Toast",
+          "description": "",
+          "price": 0,
+          "image": "",
+          "featured": false,
+          "badge": ""
+        },
+        {
+          "title": "Kaşarlı Tost / Cheddar Toast",
+          "description": "",
+          "price": 0,
+          "image": "",
+          "featured": false,
+          "badge": ""
+        },
+        {
+          "title": "Kavurmalı Kaşarlı Tost / Minced Meat and Cheddar Toast",
+          "description": "",
+          "price": 0,
+          "image": "",
+          "featured": false,
+          "badge": ""
+        },
+        {
+          "title": "Beyaz Peynirli Tost / White Cheese Toast",
+          "description": "",
+          "price": 0,
+          "image": "",
+          "featured": false,
+          "badge": ""
+        }
+      ]
+    },
+    {
+      "category": "Gozleme Options",
+      "items": [
+        {
+          "title": "Kaşarlı Gözleme / Cheddar Gozleme",
+          "description": "",
+          "price": 0,
+          "image": "",
+          "featured": false,
+          "badge": ""
+        },
+        {
+          "title": "Kaşarlı Çedarlı Gözleme / Cheddar and Cheddar Gozleme",
+          "description": "",
+          "price": 0,
+          "image": "",
+          "featured": false,
+          "badge": ""
+        },
+        {
+          "title": "Kaşarlı Çedarlı Sucuklu Gözleme / Cheddar, Cheddar and Sausage Gozleme",
+          "description": "",
+          "price": 0,
+          "image": "",
+          "featured": false,
+          "badge": ""
+        },
+        {
+          "title": "Kaşarlı Kavurmalı Gözleme / Minced Meat and Cheddar Gozleme",
+          "description": "",
+          "price": 0,
+          "image": "",
+          "featured": false,
+          "badge": ""
+        },
+        {
+          "title": "Kaşarlı, Mısırlı, Tonbalıklı Gözleme / Cheddar, Corn and Tuna Gozleme",
+          "description": "",
+          "price": 0,
+          "image": "",
+          "featured": false,
+          "badge": ""
+        },
+        {
+          "title": "Beyaz Peynirli Gözleme / White Cheese Gozleme",
+          "description": "",
+          "price": 0,
+          "image": "",
+          "featured": false,
+          "badge": ""
+        },
+        {
+          "title": "Ispanaklı Gözleme / Spinach Gozleme",
+          "description": "",
+          "price": 0,
+          "image": "",
+          "featured": false,
+          "badge": ""
+        },
+        {
+          "title": "Ispanaklı, Kaşarlı Gözleme / Spinach and Cheddar Gozleme",
+          "description": "",
+          "price": 0,
+          "image": "",
+          "featured": false,
+          "badge": ""
+        }
+      ]
+    },
+    {
+      "category": "Sandwiches",
+      "items": [
+        {
+          "title": "Soğuk Sandviç / Cold Sandwich",
+          "description": "",
+          "price": 0,
+          "image": "",
+          "featured": false,
+          "badge": ""
+        },
+        {
+          "title": "Köfte Sandviç / Minced Meat Sandwich",
+          "description": "",
+          "price": 0,
+          "image": "",
+          "featured": false,
+          "badge": ""
+        },
+        {
+          "title": "Ton Balıklı Sandviç / Tuna Sandwich",
+          "description": "",
+          "price": 0,
+          "image": "",
+          "featured": false,
+          "badge": ""
+        },
+        {
+          "title": "Beyaz Peynirli Sandviç / White Cheese Sandwich",
+          "description": "",
+          "price": 0,
           "image": "",
           "featured": false,
           "badge": ""
@@ -38,18 +258,63 @@
       "category": "Main Dishes",
       "items": [
         {
-          "title": "Grilled Chicken",
-          "description": "With seasonal vegetables and lemon butter.",
-          "price": 220,
-          "image": "/canpikafe/uploads/chicken.jpg",
-          "featured": true,
-          "badge": "Dish of the Day"
+          "title": "Köfte / Minced Meat",
+          "description": "",
+          "price": 0,
+          "image": "",
+          "featured": false,
+          "badge": ""
         },
         {
-          "title": "Beef Burger",
-          "description": "Homemade bun, cheddar, caramelized onion.",
-          "price": 260,
-          "image": "/canpikafe/uploads/burger.jpg",
+          "title": "Menemen / Menemen",
+          "description": "",
+          "price": 0,
+          "image": "",
+          "featured": false,
+          "badge": ""
+        },
+        {
+          "title": "Canpi Burger / Canpi Burger",
+          "description": "",
+          "price": 0,
+          "image": "",
+          "featured": false,
+          "badge": ""
+        }
+      ]
+    },
+    {
+      "category": "Salads",
+      "items": [
+        {
+          "title": "Mevsim Salatası / Seasonal Salad",
+          "description": "",
+          "price": 0,
+          "image": "",
+          "featured": false,
+          "badge": ""
+        },
+        {
+          "title": "Ton Balıklı Salata / Tuna Salad",
+          "description": "",
+          "price": 0,
+          "image": "",
+          "featured": false,
+          "badge": ""
+        },
+        {
+          "title": "Akdeniz Salata / Mediterranean Salad",
+          "description": "",
+          "price": 0,
+          "image": "",
+          "featured": false,
+          "badge": ""
+        },
+        {
+          "title": "Peynirli Akdeniz Salata / Cheese Mediterranean Salad",
+          "description": "",
+          "price": 0,
+          "image": "",
           "featured": false,
           "badge": ""
         }
@@ -61,17 +326,153 @@
       "category": "Hot Drinks",
       "items": [
         {
-          "title": "Turkish Tea",
-          "description": "Freshly brewed, served in traditional glass.",
-          "price": 25,
-          "image": "/canpikafe/uploads/tea.jpg",
+          "title": "Americano / Americano",
+          "description": "",
+          "price": 0,
+          "image": "",
           "featured": false,
           "badge": ""
         },
         {
-          "title": "Turkish Coffee",
-          "description": "Traditional finely ground coffee.",
-          "price": 45,
+          "title": "Cappuccino / Cappuccino",
+          "description": "",
+          "price": 0,
+          "image": "",
+          "featured": false,
+          "badge": ""
+        },
+        {
+          "title": "Espresso / Espresso",
+          "description": "",
+          "price": 0,
+          "image": "",
+          "featured": false,
+          "badge": ""
+        },
+        {
+          "title": "Double Espresso / Double Espresso",
+          "description": "",
+          "price": 0,
+          "image": "",
+          "featured": false,
+          "badge": ""
+        },
+        {
+          "title": "Filtre Kahve / Filter Coffee",
+          "description": "",
+          "price": 0,
+          "image": "",
+          "featured": false,
+          "badge": ""
+        },
+        {
+          "title": "Sütlü Filtre Kahve / Milk Filter Coffee",
+          "description": "",
+          "price": 0,
+          "image": "",
+          "featured": false,
+          "badge": ""
+        },
+        {
+          "title": "Latte / Latte",
+          "description": "",
+          "price": 0,
+          "image": "",
+          "featured": false,
+          "badge": ""
+        },
+        {
+          "title": "Türk Kahvesi / Turkish Coffee",
+          "description": "",
+          "price": 0,
+          "image": "",
+          "featured": false,
+          "badge": ""
+        },
+        {
+          "title": "Double Türk Kahvesi / Double Turkish Coffee",
+          "description": "",
+          "price": 0,
+          "image": "",
+          "featured": false,
+          "badge": ""
+        },
+        {
+          "title": "Sahlep / Sahlep",
+          "description": "",
+          "price": 0,
+          "image": "",
+          "featured": false,
+          "badge": ""
+        },
+        {
+          "title": "Nescafe / Nescafe",
+          "description": "",
+          "price": 0,
+          "image": "",
+          "featured": false,
+          "badge": ""
+        },
+        {
+          "title": "Sütlü Nescafe / Milk Nescafe",
+          "description": "",
+          "price": 0,
+          "image": "",
+          "featured": false,
+          "badge": ""
+        },
+        {
+          "title": "Sıcak Çikolata / Hot Chocolate",
+          "description": "",
+          "price": 0,
+          "image": "",
+          "featured": false,
+          "badge": ""
+        },
+        {
+          "title": "Sütlü Türk Kahvesi / Milk Turkish Coffee",
+          "description": "",
+          "price": 0,
+          "image": "",
+          "featured": false,
+          "badge": ""
+        },
+        {
+          "title": "Bardak Çay / Cup of Tea",
+          "description": "",
+          "price": 0,
+          "image": "",
+          "featured": false,
+          "badge": ""
+        },
+        {
+          "title": "Fincan Çay / Cup of Tea in a Cup",
+          "description": "",
+          "price": 0,
+          "image": "",
+          "featured": false,
+          "badge": ""
+        },
+        {
+          "title": "Bitki Çayları / Herbal Teas",
+          "description": "",
+          "price": 0,
+          "image": "",
+          "featured": false,
+          "badge": ""
+        },
+        {
+          "title": "Süt / Milk",
+          "description": "",
+          "price": 0,
+          "image": "",
+          "featured": false,
+          "badge": ""
+        },
+        {
+          "title": "Ballı Süt / Honey Milk",
+          "description": "",
+          "price": 0,
           "image": "",
           "featured": false,
           "badge": ""
@@ -82,53 +483,160 @@
       "category": "Cold Drinks",
       "items": [
         {
-          "title": "Ayran",
-          "description": "Refreshing yogurt drink.",
-          "price": 35,
+          "title": "Meyve Suyu / Fruit Juice",
+          "description": "",
+          "price": 0,
           "image": "",
           "featured": false,
           "badge": ""
         },
         {
-          "title": "Fresh Orange Juice",
-          "description": "Freshly squeezed.",
-          "price": 80,
+          "title": "Cola / Cola",
+          "description": "",
+          "price": 0,
           "image": "",
-          "featured": true,
-          "badge": "Special"
+          "featured": false,
+          "badge": ""
+        },
+        {
+          "title": "Fanta / Fanta",
+          "description": "",
+          "price": 0,
+          "image": "",
+          "featured": false,
+          "badge": ""
+        },
+        {
+          "title": "Ice Tea / Iced Tea",
+          "description": "",
+          "price": 0,
+          "image": "",
+          "featured": false,
+          "badge": ""
+        },
+        {
+          "title": "Maden Suyu / Mineral Water",
+          "description": "",
+          "price": 0,
+          "image": "",
+          "featured": false,
+          "badge": ""
+        },
+        {
+          "title": "Meyveli Maden Suyu / Fruit Mineral Water",
+          "description": "",
+          "price": 0,
+          "image": "",
+          "featured": false,
+          "badge": ""
+        },
+        {
+          "title": "Su / Water",
+          "description": "",
+          "price": 0,
+          "image": "",
+          "featured": false,
+          "badge": ""
+        },
+        {
+          "title": "Soğuk Kahve / Cold Coffee",
+          "description": "",
+          "price": 0,
+          "image": "",
+          "featured": false,
+          "badge": ""
+        },
+        {
+          "title": "Sütlü Soğuk Kahve / Milk Cold Coffee",
+          "description": "",
+          "price": 0,
+          "image": "",
+          "featured": false,
+          "badge": ""
+        },
+        {
+          "title": "Ayran / Ayran",
+          "description": "",
+          "price": 0,
+          "image": "",
+          "featured": false,
+          "badge": ""
+        },
+        {
+          "title": "Churchill / Churchill",
+          "description": "",
+          "price": 0,
+          "image": "",
+          "featured": false,
+          "badge": ""
+        },
+        {
+          "title": "Gazoz / Soda",
+          "description": "",
+          "price": 0,
+          "image": "",
+          "featured": false,
+          "badge": ""
         }
       ]
     }
   ],
   "desserts": [
     {
-      "category": "Traditional",
+      "category": "Desserts",
       "items": [
         {
-          "title": "Baklava",
-          "description": "Pistachio, honey syrup.",
-          "price": 120,
-          "image": "/canpikafe/uploads/baklava.jpg",
-          "featured": true,
-          "badge": "Special"
-        },
-        {
-          "title": "Künefe",
-          "description": "Warm cheese dessert with syrup and pistachio.",
-          "price": 150,
+          "title": "Tiramisu / Tiramisu",
+          "description": "",
+          "price": 0,
           "image": "",
           "featured": false,
           "badge": ""
-        }
-      ]
-    },
-    {
-      "category": "Cakes & Pastries",
-      "items": [
+        },
         {
-          "title": "Cheesecake",
-          "description": "Classic New York style cheesecake.",
-          "price": 130,
+          "title": "Browni / Brownie",
+          "description": "",
+          "price": 0,
+          "image": "",
+          "featured": false,
+          "badge": ""
+        },
+        {
+          "title": "Canpi Tatlı / Canpi Dessert",
+          "description": "",
+          "price": 0,
+          "image": "",
+          "featured": false,
+          "badge": ""
+        },
+        {
+          "title": "Havuçlu Muhallebili Tatlı / Carrot Semolina Dessert",
+          "description": "",
+          "price": 0,
+          "image": "",
+          "featured": false,
+          "badge": ""
+        },
+        {
+          "title": "Magnolya / Magnolia",
+          "description": "",
+          "price": 0,
+          "image": "",
+          "featured": false,
+          "badge": ""
+        },
+        {
+          "title": "Sütlaç / Rice Pudding",
+          "description": "",
+          "price": 0,
+          "image": "",
+          "featured": false,
+          "badge": ""
+        },
+        {
+          "title": "Kurabiye / Cookies",
+          "description": "",
+          "price": 0,
           "image": "",
           "featured": false,
           "badge": ""
