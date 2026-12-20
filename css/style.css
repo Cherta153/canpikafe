@@ -505,3 +505,7 @@ header nav a.nav-home.active svg,
 footer nav a.nav-home.active svg {
   stroke: var(--accent);
 }
+/* Отступ сверху при переходе по якорю */
+.section {
+  scroll-margin-top: 90px;
+}
