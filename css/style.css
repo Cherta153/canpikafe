@@ -10,6 +10,10 @@
 
 * { box-sizing: border-box; }
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   margin: 0;
   font-family: "Georgia", "Times New Roman", serif;
@@ -66,18 +70,21 @@ header nav a {
   font-size: 14px;
   text-transform: uppercase;
   letter-spacing: 1.5px;
-}
-
-header nav a:hover { color: var(--accent); }
-
-/* Пункт Home с иконкой домика */
-header nav a.nav-home,
-footer nav a.nav-home {
   display: inline-flex;
   align-items: center;
   gap: 7px;
 }
 
+header nav a:hover { color: var(--accent); }
+
+/* Активный пункт (текущая страница) */
+header nav a.active,
+footer nav a.active {
+  color: var(--accent);
+  font-weight: bold;
+}
+
+/* Иконка домика для Home */
 header nav a.nav-home svg,
 footer nav a.nav-home svg {
   width: 15px;
@@ -88,6 +95,11 @@ footer nav a.nav-home svg {
   fill: none;
   stroke-linecap: square;
   stroke-linejoin: miter;
+}
+
+header nav a.nav-home.active svg,
+footer nav a.nav-home.active svg {
+  stroke: var(--accent);
 }
 
 .lang-switch {
@@ -110,7 +122,7 @@ footer nav a.nav-home svg {
   border-color: var(--accent);
 }
 
-/* ===== ГЛАВНАЯ: три карточки в ряд ===== */
+/* ===== ГЛАВНАЯ: три карточки ===== */
 .category-grid {
   max-width: 1320px;
   width: 100%;
@@ -199,6 +211,7 @@ footer .footer-logo .logo-img {
 footer nav {
   display: flex;
   gap: 18px;
+  align-items: center;
 }
 
 footer nav a {
@@ -207,6 +220,9 @@ footer nav a {
   text-decoration: none;
   text-transform: uppercase;
   letter-spacing: 1px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
 }
 
 footer nav a:hover { color: var(--accent); }
@@ -237,6 +253,7 @@ footer nav a:hover { color: var(--accent); }
   margin: 0 auto;
   padding: 24px 40px;
   text-align: left;
+  scroll-margin-top: 90px; /* отступ при прокрутке к якорю */
 }
 
 .section h2 {
@@ -248,7 +265,6 @@ footer nav a:hover { color: var(--accent); }
   text-align: left;
 }
 
-/* Заголовок подраздела */
 .category-title {
   font-size: 20px;
   color: var(--accent);
@@ -284,9 +300,7 @@ footer nav a:hover { color: var(--accent); }
   text-align: left;
 }
 
-.menu-row.featured {
-  border: 2px solid var(--accent);
-}
+.menu-row.featured { border: 2px solid var(--accent); }
 
 .menu-row .thumb {
   width: 160px;
@@ -386,7 +400,6 @@ footer nav a:hover { color: var(--accent); }
   letter-spacing: 0.5px;
 }
 
-/* Контакты и SVG-иконки */
 .contact-list {
   list-style: none;
   padding: 0;
@@ -434,7 +447,6 @@ footer nav a:hover { color: var(--accent); }
 
 .contact-list a:hover { color: var(--accent); }
 
-/* Карта */
 .map-link {
   display: block;
   border-radius: 10px;
@@ -493,19 +505,4 @@ footer nav a:hover { color: var(--accent); }
   .menu-row .price {
     text-align: left;
   }
-}
-/* Активный пункт меню (текущая страница) */
-header nav a.active,
-footer nav a.active {
-  color: var(--accent);
-  font-weight: bold;
-}
-
-header nav a.nav-home.active svg,
-footer nav a.nav-home.active svg {
-  stroke: var(--accent);
-}
-/* Отступ сверху при переходе по якорю */
-.section {
-  scroll-margin-top: 90px;
 }
