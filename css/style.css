@@ -494,3 +494,14 @@ footer nav a:hover { color: var(--accent); }
     text-align: left;
   }
 }
+/* Активный пункт меню (текущая страница) */
+header nav a.active,
+footer nav a.active {
+  color: var(--accent);
+  font-weight: bold;
+}
+
+header nav a.nav-home.active svg,
+footer nav a.nav-home.active svg {
+  stroke: var(--accent);
+}
